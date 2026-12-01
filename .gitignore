@@ -1,0 +1,7 @@
+node_modules
+dist
+_menu_extract
+*.log
+editor.password
+.env
+.env.*

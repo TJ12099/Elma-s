@@ -1,0 +1,2734 @@
+{
+  "categories": [
+    {
+      "id": "specials",
+      "label": "Specials",
+      "image": "/images/Burgers4.jpg"
+    },
+    {
+      "id": "breakfast",
+      "label": "Breakfast",
+      "image": "/images/Breakfast.jpg"
+    },
+    {
+      "id": "light",
+      "label": "Light meals",
+      "image": "/images/Sandwich1.jpg"
+    },
+    {
+      "id": "burgers",
+      "label": "Burgers",
+      "image": "/images/Burgers1.jpg"
+    },
+    {
+      "id": "mains",
+      "label": "Mains",
+      "image": "/images/Chicken_Strips1.jpg"
+    },
+    {
+      "id": "salads",
+      "label": "Salads & baskets",
+      "image": "/images/Salad.jpg"
+    },
+    {
+      "id": "platters",
+      "label": "Platters",
+      "image": "/images/Wrap1.jpg"
+    },
+    {
+      "id": "kiddies",
+      "label": "Kiddies",
+      "image": "/images/Waffle1.jpg"
+    },
+    {
+      "id": "sweet",
+      "label": "Desserts",
+      "image": "/images/Sundae1.jpg"
+    },
+    {
+      "id": "hot",
+      "label": "Hot drinks",
+      "image": "/images/Coffee2.jpg"
+    },
+    {
+      "id": "cold",
+      "label": "Cold drinks",
+      "image": "/images/Milkshake1.jpg"
+    },
+    {
+      "id": "cocktails",
+      "label": "Cocktails",
+      "image": "/images/Cocktail1.jpg"
+    },
+    {
+      "id": "alcohol",
+      "label": "Beers & wine",
+      "image": "/images/Cocktail11.jpg"
+    }
+  ],
+  "sectionNotes": [
+    {
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "note": "All combos include a 125ml fruit juice and a regular coffee or tea."
+    },
+    {
+      "category": "breakfast",
+      "section": "Omelettes",
+      "note": "Served with grilled tomato, toast, butter, jam and a 125ml fruit juice. Choose white, brown, health or rye bread."
+    },
+    {
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "note": "All breakfasts include a 125ml fruit juice."
+    },
+    {
+      "category": "light",
+      "section": "Tramezzinis",
+      "note": "Made with mozzarella and cheddar. Served with chips or salad."
+    },
+    {
+      "category": "light",
+      "section": "Sandwiches",
+      "note": "Served with a half portion of chips or a side French salad. Choose white, brown, health or rye bread."
+    },
+    {
+      "category": "light",
+      "section": "Smashed avo",
+      "note": "On a slice of toast, in season, topped with fried onion rings. Choose white, brown, health or rye bread."
+    },
+    {
+      "category": "light",
+      "section": "Open grilled cheese",
+      "note": "With or without mayonnaise. Chopped sweet peppers, tomato and onion on toast, served with a side salad. Choose white, brown, health or rye bread."
+    },
+    {
+      "category": "light",
+      "section": "Wraps",
+      "note": "Served with chips or a side French salad."
+    },
+    {
+      "category": "salads",
+      "section": "Meals in a basket",
+      "note": "Good for sharing. Dips: honey mustard, Miracle Whip, sweet chilli, cheese, mushroom, pepper, tartare, or sweet and sour. Add a chicken samoosa or veg spring roll for R10 each."
+    },
+    {
+      "category": "burgers",
+      "section": "Burgers & dagwoods",
+      "note": "All topped with crispy fried onion rings. Choose a 120g homemade beef patty, 140g chicken fillet, deboned pork rib, or a vegetable patty. Vegetarian option: mushroom sauce replaces the bacon."
+    },
+    {
+      "category": "burgers",
+      "section": "Speciality burgers",
+      "note": "Served with chips and crispy fried onion rings. Same patty choices as the classic burgers. Vegetarian option: mushrooms or avo, in season, replace the bacon."
+    },
+    {
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "note": "Served with chips, French salad, flavoured rice, vegetables, crispy fried onion rings or braaipap. For a lower-carb plate, choose salad or stir-fried vegetables."
+    },
+    {
+      "category": "mains",
+      "section": "Pies",
+      "note": "Availability depends on stock from the supplier."
+    },
+    {
+      "category": "hot",
+      "section": "Hot drinks",
+      "note": "Served with sugar or 1 sachet of honey. Extra honey is R6 a sachet."
+    },
+    {
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "note": "Syrup can be swapped for 1 sachet of honey. Extra honey is R5 a sachet."
+    },
+    {
+      "category": "alcohol",
+      "section": "Spirits",
+      "note": "25ml tot."
+    },
+    {
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "note": "A toy is included for children under 12. Chips can be swapped for salad or mashed butternut."
+    },
+    {
+      "category": "platters",
+      "section": "Platters",
+      "note": "Frozen meals to go are also available. Ask in store about today's selection."
+    }
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "category": "specials",
+      "section": "Senior special",
+      "name": "Senior special",
+      "price": "R145",
+      "description": "Monday to Friday. Drink: regular soda, small coffee, tea or a small milkshake. Main: bobotie, quiche, hake or chicken schnitzel. One side: chips, salad, savoury rice or vegetables. Dessert: ice cream and chocolate sauce, half a waffle with cream or ice cream, or peppermint crisp tart with cream.",
+      "hidden": false
+    },
+    {
+      "id": "m2",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Monday schnitzel",
+      "price": "R89",
+      "description": "Single chicken schnitzel with chips and a sauce of your choice.",
+      "hidden": false
+    },
+    {
+      "id": "m3",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Tuesday waffle",
+      "price": "Half R29 · Full R49",
+      "description": "Waffle with ice cream or cream.",
+      "hidden": false
+    },
+    {
+      "id": "m4",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Wednesday milkshakes",
+      "price": "20% off",
+      "description": "20% off all milkshakes.",
+      "hidden": false
+    },
+    {
+      "id": "m5",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Thursday mac & cheese",
+      "price": "R59",
+      "description": "Gourmet mac and cheese.",
+      "hidden": false
+    },
+    {
+      "id": "m6",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Friday cheeseburger",
+      "price": "R79",
+      "description": "Cheeseburger and chips. 120g beef patty, chicken fillet, deboned rib or a vegetable patty.",
+      "hidden": false
+    },
+    {
+      "id": "m7",
+      "category": "specials",
+      "section": "Weekday specials",
+      "name": "Saturday happy hour",
+      "price": "50% off the cheapest",
+      "description": "Buy any 2 mocktails or cocktails and get 50% off the cheapest one.",
+      "hidden": false
+    },
+    {
+      "id": "m8",
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "name": "Mini breakfast",
+      "price": "R77",
+      "description": "1 egg, 2 bacon, grilled tomato, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m9",
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "name": "Chicken liver breaka",
+      "price": "R98",
+      "description": "Braaipap, 2 eggs, and fried chicken livers in a mild or hot creamy peri-peri sauce, or tomato and onion sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m10",
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "name": "Survivor breakfast combo",
+      "price": "R109",
+      "description": "Braaipap, 2 eggs, 150g savoury mince, grilled tomato and gravy.",
+      "hidden": false
+    },
+    {
+      "id": "m11",
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "name": "Farmers breakfast combo",
+      "price": "R115",
+      "description": "Braaipap, 2 eggs, 2 bacon, boerewors, grilled tomato and gravy.",
+      "hidden": false
+    },
+    {
+      "id": "m12",
+      "category": "breakfast",
+      "section": "Breakfast combos",
+      "name": "Elma's breakfast combo",
+      "price": "R122",
+      "description": "2 eggs, 2 bacon, pork sausage, fried mushrooms, grilled tomato, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m13",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "Pap & kaiings",
+      "price": "R99",
+      "description": "Braaipap, kaiings (cubed pork belly) and grilled tomato.",
+      "hidden": false
+    },
+    {
+      "id": "m14",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "Pap & kaiings with eggs",
+      "price": "R118",
+      "description": "2 eggs, braaipap, kaiings (cubed pork belly) and grilled tomato.",
+      "hidden": false
+    },
+    {
+      "id": "m15",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "Breakfast wrap",
+      "price": "R86",
+      "description": "Toasted wrap with bacon bits, 1 scrambled egg, grated cheddar and diced tomato.",
+      "hidden": false
+    },
+    {
+      "id": "m16",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "Breakfast bowl",
+      "price": "R100",
+      "description": "Scrambled egg, potato bites, and pork sausage mixed with onions, mushroom and peppers, topped with avo and grated cheese.",
+      "hidden": false
+    },
+    {
+      "id": "m17",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "Breakfast tramezzini",
+      "price": "Half R77 · Full R148",
+      "description": "Bacon, egg, sliced tomato, and grated mozzarella and cheddar. Served with chips or salad.",
+      "hidden": false
+    },
+    {
+      "id": "m18",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "UBB (Unreal budget breakfast)",
+      "price": "R62",
+      "description": "2 eggs, 1 bacon, half a portion of chips, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m19",
+      "category": "breakfast",
+      "section": "Breakfast favourites",
+      "name": "UBB loaded",
+      "price": "R80",
+      "description": "Extra rasher of bacon and a full portion of chips.",
+      "hidden": false
+    },
+    {
+      "id": "m20",
+      "category": "breakfast",
+      "section": "Omelettes",
+      "name": "Omelette with cheddar, mozzarella & mince",
+      "price": "R112",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m21",
+      "category": "breakfast",
+      "section": "Omelettes",
+      "name": "Omelette with bacon, cheese & mushroom",
+      "price": "R107",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m22",
+      "category": "breakfast",
+      "section": "Omelettes",
+      "name": "Basic omelette",
+      "price": "R44",
+      "description": "No cheese.",
+      "hidden": false
+    },
+    {
+      "id": "m23",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Egg",
+      "price": "R9",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m24",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Mixed cheese",
+      "price": "R20",
+      "description": "Cheddar and mozzarella.",
+      "hidden": false
+    },
+    {
+      "id": "m25",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Chopped tomato",
+      "price": "R7",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m26",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Caramelised onion",
+      "price": "R9",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m27",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Chopped hickory ham",
+      "price": "R14",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m28",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Portion of bacon bits",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m29",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Grilled mushrooms",
+      "price": "R26",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m30",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "Avo",
+      "price": "R15",
+      "description": "In season.",
+      "hidden": false
+    },
+    {
+      "id": "m31",
+      "category": "breakfast",
+      "section": "Add extra fillings",
+      "name": "2 rashers bacon on the side",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m32",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Health",
+      "price": "R69",
+      "description": "Crunchy muesli, fresh fruit, plain or flavoured yoghurt, and honey.",
+      "hidden": false
+    },
+    {
+      "id": "m33",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Hurry up",
+      "price": "R50",
+      "description": "1 egg, 1 bacon, grilled tomato, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m34",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Breakfast bun",
+      "price": "R100",
+      "description": "1 egg, 1 cheese slice and 2 bacon on a toasted sesame bun, with grilled tomato, pork sausage and potato rosties.",
+      "hidden": false
+    },
+    {
+      "id": "m35",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Chicken livers on toast",
+      "price": "R60",
+      "description": "Fried chicken livers in a hot or mild creamy peri-peri sauce, or tomato and onion sauce, on toast with grilled tomato.",
+      "hidden": false
+    },
+    {
+      "id": "m36",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Breakfast waffle",
+      "price": "Half R64 · Full R99",
+      "description": "Waffle topped with scrambled egg, bacon bits, and grated mozzarella and cheddar.",
+      "hidden": false
+    },
+    {
+      "id": "m37",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "French toast and syrup",
+      "price": "R38",
+      "description": "White or brown bread. Syrup can be swapped for 1 sachet of honey. Extra honey is R6 a sachet.",
+      "hidden": false
+    },
+    {
+      "id": "m38",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "French toast with banana & bacon",
+      "price": "R69",
+      "description": "Fried banana and 2 rashers of bacon.",
+      "hidden": false
+    },
+    {
+      "id": "m39",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "On the run",
+      "price": "R46",
+      "description": "2 eggs, grilled tomato, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m40",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "City beat",
+      "price": "R106",
+      "description": "2 eggs, 2 bacon, pork sausage, 2 potato rosties, toast, butter and jam.",
+      "hidden": false
+    },
+    {
+      "id": "m41",
+      "category": "breakfast",
+      "section": "Breakfasts",
+      "name": "Savoury mince & egg",
+      "price": "R83",
+      "description": "Savoury mince on toast topped with an egg.",
+      "hidden": false
+    },
+    {
+      "id": "m42",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Grilled banana",
+      "price": "R11",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m43",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Pork sausage",
+      "price": "R19",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m44",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Cocktail cheese grillers",
+      "price": "R18",
+      "description": "3 grillers.",
+      "hidden": false
+    },
+    {
+      "id": "m45",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Boerewors 120g",
+      "price": "R42",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m46",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Beef patty 120g",
+      "price": "R37",
+      "description": "Pure beef.",
+      "hidden": false
+    },
+    {
+      "id": "m47",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Boneless rib",
+      "price": "R34",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m48",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Baked beans",
+      "price": "R18",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m49",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Chicken livers portion",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m50",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Kaiings portion",
+      "price": "R59",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m51",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Potato rosties",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m52",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Chips, half portion",
+      "price": "R17",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m53",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Chips",
+      "price": "R27",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m54",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Crispy fried onion rings",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m55",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Toast & butter",
+      "price": "R11",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m56",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Butter",
+      "price": "R4",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m57",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Honey",
+      "price": "R6",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m58",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Jam",
+      "price": "R5",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m59",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Braaipap & kaiings, half portion",
+      "price": "R38",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m60",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Braaipap, half portion",
+      "price": "R8",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m61",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Grilled mushroom",
+      "price": "R26",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m62",
+      "category": "breakfast",
+      "section": "Add to your meal",
+      "name": "Half braaipap & savoury mince",
+      "price": "R58",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m63",
+      "category": "light",
+      "section": "High protein / low carb",
+      "name": "Naked burger",
+      "price": "R65",
+      "description": "No bun. Homemade 120g beef, chicken, rib or veg patty with a slice of cheese, lettuce, tomato, gherkin and onion. Burger sauce on the side.",
+      "hidden": false
+    },
+    {
+      "id": "m64",
+      "category": "light",
+      "section": "High protein / low carb",
+      "name": "Protein chicken",
+      "price": "R76",
+      "description": "Grilled chicken fillet topped with a mozzarella slice, grilled baby tomatoes, feta and olives.",
+      "hidden": false
+    },
+    {
+      "id": "m65",
+      "category": "light",
+      "section": "High protein / low carb",
+      "name": "Protein breakfast",
+      "price": "R95",
+      "description": "2 eggs, 2 rashers of bacon, avocado and grilled baby tomatoes.",
+      "hidden": false
+    },
+    {
+      "id": "m66",
+      "category": "light",
+      "section": "High protein / low carb",
+      "name": "Protein omelette",
+      "price": "R86",
+      "description": "2 egg omelette with grated cheddar, avo in season, feta and bacon bits.",
+      "hidden": false
+    },
+    {
+      "id": "m67",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Vegetarian breakfast",
+      "price": "R103",
+      "description": "2 eggs, baked beans, fried mushrooms, 2 potato rosties, grilled tomato, toast, butter, jam and a 125ml juice.",
+      "hidden": false
+    },
+    {
+      "id": "m68",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Vegetarian wrap",
+      "price": "R70",
+      "description": "Feta, peppadews, chopped tomato, onion, lettuce and creamy sweet chilli mayo.",
+      "hidden": false
+    },
+    {
+      "id": "m69",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Macaroni & cheese",
+      "price": "R75",
+      "description": "Served with a French side salad.",
+      "hidden": false
+    },
+    {
+      "id": "m70",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Fruity waffle",
+      "price": "Half R45 · Full R75",
+      "description": "Fresh fruit on a waffle with plain or flavoured yoghurt and honey.",
+      "hidden": false
+    },
+    {
+      "id": "m71",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Tramezzini feta & avocado",
+      "price": "Half R77 · Full R143",
+      "description": "In season. Made with mozzarella and cheddar. Served with chips or salad.",
+      "hidden": false
+    },
+    {
+      "id": "m72",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Savoury pancake",
+      "price": "Single R45 · Double R86",
+      "description": "Filled with grilled crunchy vegetables and a creamy cheese or mushroom sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m73",
+      "category": "light",
+      "section": "Vegetarian",
+      "name": "Vegetarian omelette",
+      "price": "R115",
+      "description": "Mozzarella, cheddar, feta, peppadew and spinach.",
+      "hidden": false
+    },
+    {
+      "id": "m74",
+      "category": "light",
+      "section": "Tramezzinis",
+      "name": "Savoury mince tramezzini",
+      "price": "Half R82 · Full R140",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m75",
+      "category": "light",
+      "section": "Tramezzinis",
+      "name": "Chicken mayonnaise tramezzini",
+      "price": "Half R75 · Full R116",
+      "description": "No cheese.",
+      "hidden": false
+    },
+    {
+      "id": "m76",
+      "category": "light",
+      "section": "Tramezzinis",
+      "name": "Bacon, feta & avocado tramezzini",
+      "price": "Half R98 · Full R172",
+      "description": "Avo in season.",
+      "hidden": false
+    },
+    {
+      "id": "m77",
+      "category": "light",
+      "section": "Savoury waffles",
+      "name": "Chicken mayo & mixed cheese waffle",
+      "price": "Half R48 · Full R96",
+      "description": "Sweet and salty.",
+      "hidden": false
+    },
+    {
+      "id": "m78",
+      "category": "light",
+      "section": "Savoury waffles",
+      "name": "Bacon bits, mushrooms & mixed cheese waffle",
+      "price": "Half R52 · Full R96",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m79",
+      "category": "light",
+      "section": "Light meals & starters",
+      "name": "Crispy fried chicken strips",
+      "price": "Half R52 · Full R102",
+      "description": "Drizzled with sweet chilli sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m80",
+      "category": "light",
+      "section": "Light meals & starters",
+      "name": "Chicken livers",
+      "price": "Half R45 · Full R78",
+      "description": "Mild or hot creamy peri-peri, or creamy tomato and onion sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m81",
+      "category": "light",
+      "section": "Light meals & starters",
+      "name": "Sauce on the side",
+      "price": "R10",
+      "description": "A small bowl of cheese, mushroom or pepper sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m82",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Cheese & tomato",
+      "price": "R68",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m83",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Ham & cheese",
+      "price": "R77",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m84",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Ham, cheese & tomato",
+      "price": "R80",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m85",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Chicken mayonnaise",
+      "price": "R77",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m86",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Bacon & eggs",
+      "price": "R78",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m87",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Bacon, cheese & eggs",
+      "price": "R86",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m88",
+      "category": "light",
+      "section": "Sandwiches",
+      "name": "Bacon, cheese & avocado",
+      "price": "R95",
+      "description": "Avo in season.",
+      "hidden": false
+    },
+    {
+      "id": "m89",
+      "category": "light",
+      "section": "Smashed avo",
+      "name": "Smashed avo",
+      "price": "R49",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m90",
+      "category": "light",
+      "section": "Smashed avo",
+      "name": "Smashed avo with bacon bits",
+      "price": "R62",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m91",
+      "category": "light",
+      "section": "Smashed avo",
+      "name": "Smashed avo with feta & bacon bits",
+      "price": "R74",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m92",
+      "category": "light",
+      "section": "Smashed avo",
+      "name": "Smashed avo with feta & baby tomato",
+      "price": "R72",
+      "description": "Feta and grilled baby tomato.",
+      "hidden": false
+    },
+    {
+      "id": "m93",
+      "category": "light",
+      "section": "Open grilled cheese",
+      "name": "Ham & pine",
+      "price": "R83",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m94",
+      "category": "light",
+      "section": "Open grilled cheese",
+      "name": "Bacon, feta & avocado",
+      "price": "R89",
+      "description": "Avo in season.",
+      "hidden": false
+    },
+    {
+      "id": "m95",
+      "category": "light",
+      "section": "Savoury pancakes",
+      "name": "Bobotie pancake",
+      "price": "Single R39 · Double R78",
+      "description": "Topped with sliced banana, sambal and chutney.",
+      "hidden": false
+    },
+    {
+      "id": "m96",
+      "category": "light",
+      "section": "Savoury pancakes",
+      "name": "Chicken mayo pancake",
+      "price": "Single R44 · Double R83",
+      "description": "Topped with a mushroom sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m97",
+      "category": "light",
+      "section": "Savoury pancakes",
+      "name": "Mince pancake",
+      "price": "Single R44 · Double R82",
+      "description": "Topped with a cheese sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m98",
+      "category": "light",
+      "section": "Savoury pancakes",
+      "name": "Bacon, feta & mushroom pancake",
+      "price": "Single R53 · Double R99",
+      "description": "Bacon bits, feta and fried mushrooms, topped with a mushroom sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m99",
+      "category": "light",
+      "section": "Wraps",
+      "name": "Deboned spare rib & onion wrap",
+      "price": "R99",
+      "description": "Deboned spare rib strips, fried onion rings, diced tomato, peppers, onion, shredded lettuce and rib sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m100",
+      "category": "light",
+      "section": "Wraps",
+      "name": "Chicken, feta & peppadews wrap",
+      "price": "R115",
+      "description": "Grilled or fried chicken strips, feta, peppadews, diced tomato, onion, shredded lettuce and creamy sweet chilli mayo.",
+      "hidden": false
+    },
+    {
+      "id": "m101",
+      "category": "light",
+      "section": "Wraps",
+      "name": "Bacon, avo & feta wrap",
+      "price": "R120",
+      "description": "In season. Chopped bacon, feta, avo, diced tomato, peppers, onion, shredded lettuce and creamy sweet chilli mayo.",
+      "hidden": false
+    },
+    {
+      "id": "m102",
+      "category": "salads",
+      "section": "Meals in a basket",
+      "name": "Snack basket",
+      "price": "R135",
+      "description": "Deep-fried tender chicken fillet and calamari strips in a light breading, plus cheese grillers. Served with chips and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m103",
+      "category": "salads",
+      "section": "Meals in a basket",
+      "name": "Chicken strips basket",
+      "price": "R99",
+      "description": "Deep-fried chicken fillet strips in a light breading. Served with chips and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m104",
+      "category": "salads",
+      "section": "Meals in a basket",
+      "name": "Deboned pork rib basket",
+      "price": "R99",
+      "description": "Served with chips and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m105",
+      "category": "salads",
+      "section": "Meals in a basket",
+      "name": "Rib & chicken strip basket",
+      "price": "R99",
+      "description": "Deboned pork rib and chicken strips. Served with chips and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m106",
+      "category": "salads",
+      "section": "Farm fresh salads",
+      "name": "French salad",
+      "price": "Side R34 · Full R50",
+      "description": "Lettuce, cucumber, tomato, red, green and yellow peppers, and onion rings.",
+      "hidden": false
+    },
+    {
+      "id": "m107",
+      "category": "salads",
+      "section": "Farm fresh salads",
+      "name": "Greek salad",
+      "price": "Side R44 · Full R85",
+      "description": "Lettuce, cucumber, tomato, feta, olives and onion rings.",
+      "hidden": false
+    },
+    {
+      "id": "m108",
+      "category": "salads",
+      "section": "Farm fresh salads",
+      "name": "Chef salad",
+      "price": "Side R66 · Full R96",
+      "description": "French salad with bacon bits, feta and avo.",
+      "hidden": false
+    },
+    {
+      "id": "m109",
+      "category": "salads",
+      "section": "Farm fresh salads",
+      "name": "Cluckin chicken salad",
+      "price": "R96",
+      "description": "French salad with avo, a grilled pineapple ring and a BBQ basted chicken skewer.",
+      "hidden": false
+    },
+    {
+      "id": "m110",
+      "category": "burgers",
+      "section": "Burgers & dagwoods",
+      "name": "Dagwood",
+      "price": "Single R99 · Double R138",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m111",
+      "category": "burgers",
+      "section": "Burgers & dagwoods",
+      "name": "Dagwood & chips",
+      "price": "Single R130 · Double R167",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m112",
+      "category": "burgers",
+      "section": "Burgers & dagwoods",
+      "name": "Burger & chips",
+      "price": "Single R85 · Double R121",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m113",
+      "category": "burgers",
+      "section": "Burgers & dagwoods",
+      "name": "Cheese burger & chips",
+      "price": "Single R91 · Double R133",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m114",
+      "category": "burgers",
+      "section": "Add to a burger",
+      "name": "Bacon",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m115",
+      "category": "burgers",
+      "section": "Add to a burger",
+      "name": "Avocado",
+      "price": "R15",
+      "description": "In season.",
+      "hidden": false
+    },
+    {
+      "id": "m116",
+      "category": "burgers",
+      "section": "Add to a burger",
+      "name": "Sauce",
+      "price": "R10",
+      "description": "Cheese, mushroom, sweet chilli, chilli or BBQ.",
+      "hidden": false
+    },
+    {
+      "id": "m117",
+      "category": "burgers",
+      "section": "Add to a burger",
+      "name": "Pineapple ring",
+      "price": "R8",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m118",
+      "category": "burgers",
+      "section": "Add to a burger",
+      "name": "Cheese slice",
+      "price": "R8",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m119",
+      "category": "burgers",
+      "section": "Speciality burgers",
+      "name": "Elma's cheezy cheezzze burger",
+      "price": "R125",
+      "description": "Mozzarella, a cheddar slice and cheese sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m120",
+      "category": "burgers",
+      "section": "Speciality burgers",
+      "name": "Double hula burger",
+      "price": "R135",
+      "description": "Cheese and pineapple, with any two patties.",
+      "hidden": false
+    },
+    {
+      "id": "m121",
+      "category": "burgers",
+      "section": "Speciality burgers",
+      "name": "Tropical burger",
+      "price": "R120",
+      "description": "Cheese sauce and fried pineapple rings.",
+      "hidden": false
+    },
+    {
+      "id": "m122",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Quiche",
+      "price": "R99",
+      "description": "Spinach and feta, or ham and cheese. Served with a side French salad, half a portion of chips, or crispy fried onion rings.",
+      "hidden": false
+    },
+    {
+      "id": "m123",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Beef curry & savoury rice",
+      "price": "R125",
+      "description": "Potato chunks, served with sambals, sliced banana and chutney.",
+      "hidden": false
+    },
+    {
+      "id": "m124",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Bobotie & savoury rice",
+      "price": "R108",
+      "description": "Served with sambals, sliced banana and chutney.",
+      "hidden": false
+    },
+    {
+      "id": "m125",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Gourmet macaroni & cheese",
+      "price": "R70",
+      "description": "Topped with bacon bits and crispy onion rings.",
+      "hidden": false
+    },
+    {
+      "id": "m126",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Stir fry chicken",
+      "price": "R85",
+      "description": "Savoury rice and vegetables in a sweet and sour sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m127",
+      "category": "mains",
+      "section": "Elma's specialities",
+      "name": "Chicken livers meal",
+      "price": "R76",
+      "description": "Mild or hot creamy peri-peri, or tomato and onion sauce. Served with a toasted tramezzini roll or rice.",
+      "hidden": false
+    },
+    {
+      "id": "m128",
+      "category": "mains",
+      "section": "Pies",
+      "name": "Pie, chips & gravy",
+      "price": "R99",
+      "description": "Steak and kidney, pepper steak, or chicken and mushroom.",
+      "hidden": false
+    },
+    {
+      "id": "m129",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Cheese or mushroom sauce",
+      "price": "R24",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m130",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Bacon, feta & mushroom cheese sauce",
+      "price": "R42",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m131",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Creamed spinach with feta",
+      "price": "R37",
+      "description": "With pumpkin or stir-fry vegetables.",
+      "hidden": false
+    },
+    {
+      "id": "m132",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Crumbed mushrooms",
+      "price": "R76",
+      "description": "Served with tartare sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m133",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Crispy fried onion rings",
+      "price": "R23",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m134",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Portion of chips",
+      "price": "R27",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m135",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Side French salad",
+      "price": "R34",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m136",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Side Greek salad",
+      "price": "R44",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m137",
+      "category": "mains",
+      "section": "Side dishes",
+      "name": "Side avo salad",
+      "price": "R44",
+      "description": "In season.",
+      "hidden": false
+    },
+    {
+      "id": "m138",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Chicken fillet",
+      "price": "Single R80 · Double R128",
+      "description": "Lightly breaded and grilled, with a cheese, mushroom or pepper sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m139",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Chicken schnitzel",
+      "price": "Single R109 · Double R133",
+      "description": "Deep fried, with a bowl of cheese, mushroom or pepper sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m140",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Panko chicken strips",
+      "price": "R116",
+      "description": "Served with a Greek salad.",
+      "hidden": false
+    },
+    {
+      "id": "m141",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Chicken delight",
+      "price": "R140",
+      "description": "2 chicken fillets topped with a slice of hickory ham and 3 cheese slices.",
+      "hidden": false
+    },
+    {
+      "id": "m142",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Cheddar melt chicken schnitzel",
+      "price": "Single R129 · Double R160",
+      "description": "Deep fried, topped with melted cheese, a creamy cheese, mushroom or pepper sauce, and crispy fried onion rings.",
+      "hidden": false
+    },
+    {
+      "id": "m143",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Mixed grill",
+      "price": "R161",
+      "description": "120g beef patty, boerewors, fried egg, 1 rasher of bacon and crispy fried onion rings. Add a peri-peri or BBQ basted chicken wing for R22.",
+      "hidden": false
+    },
+    {
+      "id": "m144",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Hake",
+      "price": "R115",
+      "description": "Grilled, or deep fried in a light batter, with tartare sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m145",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Calamari strips",
+      "price": "R144",
+      "description": "Deep fried in a light breading.",
+      "hidden": false
+    },
+    {
+      "id": "m146",
+      "category": "mains",
+      "section": "Chicken, seafood & grills",
+      "name": "Hake & calamari combo",
+      "price": "R171",
+      "description": "Grilled or deep-fried hake and deep-fried calamari in a light breading, with tartare sauce.",
+      "hidden": false
+    },
+    {
+      "id": "m147",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Filter coffee",
+      "price": "Small R28 · Medium R36 · Large R43",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m148",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Filter coffee refill",
+      "price": "Small R18 · Medium R23 · Large R28",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m149",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Decaf coffee",
+      "price": "Small R35 · Medium R43 · Large R50",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m150",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Condensed milk filter coffee",
+      "price": "Small R39 · Medium R45 · Large R56",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m151",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Americano",
+      "price": "Small R33 · Medium R38",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m152",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Flat white",
+      "price": "Medium R44",
+      "description": "Double shot espresso with textured milk.",
+      "hidden": false
+    },
+    {
+      "id": "m153",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Cappuccino",
+      "price": "Small R37 · Medium R45 · Large R52",
+      "description": "Espresso with textured milk.",
+      "hidden": false
+    },
+    {
+      "id": "m154",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Cremoccino",
+      "price": "Small R41 · Medium R49 · Large R60",
+      "description": "Espresso with whipped cream.",
+      "hidden": false
+    },
+    {
+      "id": "m155",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Decaf cappuccino",
+      "price": "Small R44 · Medium R51",
+      "description": "With textured milk.",
+      "hidden": false
+    },
+    {
+      "id": "m156",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Decaf cremoccino",
+      "price": "Small R48 · Medium R55",
+      "description": "Topped with whipped cream.",
+      "hidden": false
+    },
+    {
+      "id": "m157",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Espresso single",
+      "price": "R28",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m158",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Espresso double",
+      "price": "R35",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m159",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Earl Grey",
+      "price": "R28",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m160",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Five Roses tea or rooibos",
+      "price": "R28",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m161",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Red cappuccino",
+      "price": "R39",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m162",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Red cremoccino",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m163",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Red espresso",
+      "price": "R31",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m164",
+      "category": "hot",
+      "section": "Hot drinks",
+      "name": "Red latte",
+      "price": "R43",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m165",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Hot water, honey & lemon",
+      "price": "R16",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m166",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Coffee latte",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m167",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Flavoured coffee latte",
+      "price": "R49",
+      "description": "Hazelnut or salted caramel.",
+      "hidden": false
+    },
+    {
+      "id": "m168",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Decaf coffee latte",
+      "price": "R52",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m169",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Café mocha, hot chocolate, Milo or Horlicks",
+      "price": "R50",
+      "description": "Also hot white chocolate.",
+      "hidden": false
+    },
+    {
+      "id": "m170",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Slo Jo, chai latte or Bar One",
+      "price": "R50",
+      "description": "Slo Jo caramel fudge, chai latte or Bar One.",
+      "hidden": false
+    },
+    {
+      "id": "m171",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Whipped cream",
+      "price": "R9",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m172",
+      "category": "hot",
+      "section": "Hot shots",
+      "name": "Chocotino",
+      "price": "R55",
+      "description": "Hot coffee and hot chocolate, topped with whipped cream, chocolate sauce and a wafer biscuit.",
+      "hidden": false
+    },
+    {
+      "id": "m173",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Appletiser or Grapetiser",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m174",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Ice tea",
+      "price": "R41",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m175",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Still water",
+      "price": "R26",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m176",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Sparkling water",
+      "price": "R32",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m177",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Soft drink can",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m178",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Soda fountain",
+      "price": "Regular R30 · Large R39 · Bottomless R55",
+      "description": "Coke, Coke Zero, Sprite, Fanta Orange or Cream Soda, depending on availability.",
+      "hidden": false
+    },
+    {
+      "id": "m179",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Float can",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m180",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Soda fountain float",
+      "price": "Regular R43 · Large R51",
+      "description": "Coke, Coke Zero, Sprite, Fanta Orange or Cream Soda, depending on availability.",
+      "hidden": false
+    },
+    {
+      "id": "m181",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Cordial",
+      "price": "Regular R41 · Large R47",
+      "description": "Passion fruit, lime or kola tonic, with Sprite or soda water.",
+      "hidden": false
+    },
+    {
+      "id": "m182",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Fruity fizz",
+      "price": "Regular R42 · Large R50",
+      "description": "Strawberry, mango or mixed berry, with Sprite or soda water.",
+      "hidden": false
+    },
+    {
+      "id": "m183",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Rock shandy",
+      "price": "Regular R41 · Large R47",
+      "description": "A hint of alcohol.",
+      "hidden": false
+    },
+    {
+      "id": "m184",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Fruit juice",
+      "price": "Regular R39 · Large R46",
+      "description": "Orange, guava or fruit cocktail.",
+      "hidden": false
+    },
+    {
+      "id": "m185",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Fruit whip",
+      "price": "Regular R39 · Large R46",
+      "description": "Fruit cocktail juice and ice cream. The taste can change with the season.",
+      "hidden": false
+    },
+    {
+      "id": "m186",
+      "category": "cold",
+      "section": "Cold drinks",
+      "name": "Fruit smoothie",
+      "price": "Regular R45 · Large R54",
+      "description": "Yoghurt, fresh fruit, ice cream and fruit cocktail.",
+      "hidden": false
+    },
+    {
+      "id": "m187",
+      "category": "cold",
+      "section": "Milkshakes",
+      "name": "Milkshake",
+      "price": "Regular R44 · Large R51",
+      "description": "Strawberry, lime, chocolate, banana, vanilla or bubblegum.",
+      "hidden": false
+    },
+    {
+      "id": "m188",
+      "category": "cold",
+      "section": "Milkshakes",
+      "name": "Double thick milkshake",
+      "price": "Regular R52 · Large R62",
+      "description": "Topped with cream. Strawberry, lime, chocolate, banana, vanilla or bubblegum.",
+      "hidden": false
+    },
+    {
+      "id": "m189",
+      "category": "cold",
+      "section": "Milkshakes",
+      "name": "Gourmet milkshake",
+      "price": "Regular R58 · Large R66",
+      "description": "Topped with cream. Coffee, Milo, Bar One, wild berry, Horlicks, Oreo, peanut butter and syrup, milk tart, banoffee, espresso and Oreo, or salted caramel.",
+      "hidden": false
+    },
+    {
+      "id": "m190",
+      "category": "cold",
+      "section": "Milkshakes",
+      "name": "Gourmet double thick milkshake",
+      "price": "Regular R63 · Large R73",
+      "description": "Topped with cream. Same gourmet flavours as above.",
+      "hidden": false
+    },
+    {
+      "id": "m191",
+      "category": "cold",
+      "section": "Iced coffee",
+      "name": "Frozen cappuccino",
+      "price": "Regular R49 · Large R59",
+      "description": "Ice-cold double thick coffee topped with whipped cream.",
+      "hidden": false
+    },
+    {
+      "id": "m192",
+      "category": "cold",
+      "section": "Iced coffee",
+      "name": "Chocochino",
+      "price": "Regular R60 · Large R69",
+      "description": "Ice-cold coffee, hot chocolate and ice cream, topped with cream and a chocolate flake.",
+      "hidden": false
+    },
+    {
+      "id": "m193",
+      "category": "cold",
+      "section": "Iced coffee",
+      "name": "Chilled coffee",
+      "price": "R45",
+      "description": "Hazelnut or salted caramel.",
+      "hidden": false
+    },
+    {
+      "id": "m194",
+      "category": "cold",
+      "section": "Iced coffee",
+      "name": "Freezo",
+      "price": "R59",
+      "description": "Iced coffee, Bar One or caramel fudge.",
+      "hidden": false
+    },
+    {
+      "id": "m195",
+      "category": "cold",
+      "section": "Iced coffee",
+      "name": "Fruit crusher",
+      "price": "R58",
+      "description": "Mango, wild berry or strawberry.",
+      "hidden": false
+    },
+    {
+      "id": "m196",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Pina colada",
+      "price": "Mocktail R64 · Cocktail R92",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m197",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Strawberry daiquiri",
+      "price": "Mocktail R64 · Cocktail R92",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m198",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Frozen passion fruit",
+      "price": "Mocktail R64 · Cocktail R92",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m199",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Strawberry & basil gin and tonic",
+      "price": "Mocktail R64 · Cocktail R92",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m200",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Mojito",
+      "price": "Mocktail R57 · Cocktail R77",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m201",
+      "category": "cocktails",
+      "section": "Cocktails & mocktails",
+      "name": "Gin, pink tonic & berries",
+      "price": "Mocktail R57 · Cocktail R77",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m202",
+      "category": "sweet",
+      "section": "Desserts",
+      "name": "Fruit salad & ice cream",
+      "price": "R49",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m203",
+      "category": "sweet",
+      "section": "Desserts",
+      "name": "Deconstructed banana split",
+      "price": "R65",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m204",
+      "category": "sweet",
+      "section": "Desserts",
+      "name": "Ice cream with nuts",
+      "price": "R45",
+      "description": "Bar One sauce, or a chocolate or caramel dip.",
+      "hidden": false
+    },
+    {
+      "id": "m205",
+      "category": "sweet",
+      "section": "Desserts",
+      "name": "Ice cream & wild berry sauce",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m206",
+      "category": "sweet",
+      "section": "Desserts",
+      "name": "Cake of the day",
+      "price": "Ask us",
+      "description": "Ask your waitron about today's cake and the price.",
+      "hidden": false
+    },
+    {
+      "id": "m207",
+      "category": "sweet",
+      "section": "Pancakes",
+      "name": "Cinnamon sugar pancake",
+      "price": "R35",
+      "description": "2 per portion. Served with cream or ice cream.",
+      "hidden": false
+    },
+    {
+      "id": "m208",
+      "category": "sweet",
+      "section": "Pancakes",
+      "name": "Milk tart pancake",
+      "price": "R62",
+      "description": "2 per portion. Silky milk tart filling, with cream on the side.",
+      "hidden": false
+    },
+    {
+      "id": "m209",
+      "category": "sweet",
+      "section": "Pancakes",
+      "name": "Banana caramel pancake",
+      "price": "R56",
+      "description": "2 per portion. Sliced banana and caramel sauce, with cream or ice cream.",
+      "hidden": false
+    },
+    {
+      "id": "m210",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Banana & caramel waffle",
+      "price": "Half R49 · Full R75",
+      "description": "Served with ice cream or cream.",
+      "hidden": false
+    },
+    {
+      "id": "m211",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Milk tart waffle",
+      "price": "Half R52 · Full R82",
+      "description": "Silky milk tart filling, with cream or ice cream on the side.",
+      "hidden": false
+    },
+    {
+      "id": "m212",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Berry & Bar One waffle",
+      "price": "Half R52 · Full R85",
+      "description": "Topped with blueberries. Served with ice cream or cream.",
+      "hidden": false
+    },
+    {
+      "id": "m213",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Chocolate sauce & flake waffle",
+      "price": "Half R55 · Full R85",
+      "description": "Served with ice cream or cream.",
+      "hidden": false
+    },
+    {
+      "id": "m214",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Ice cream or cream & syrup waffle",
+      "price": "Half R41 · Full R62",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m215",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Fully loaded chocolate waffle",
+      "price": "R105",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m216",
+      "category": "sweet",
+      "section": "Belgian waffles",
+      "name": "Fully loaded caramel waffle",
+      "price": "R105",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m217",
+      "category": "alcohol",
+      "section": "Spirits",
+      "name": "Whisky",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m218",
+      "category": "alcohol",
+      "section": "Spirits",
+      "name": "Captain Morgan",
+      "price": "R29",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m219",
+      "category": "alcohol",
+      "section": "Spirits",
+      "name": "Brandy",
+      "price": "R27",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m220",
+      "category": "alcohol",
+      "section": "Spirits",
+      "name": "Gin or vodka",
+      "price": "R26",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m221",
+      "category": "alcohol",
+      "section": "Spirits",
+      "name": "Mixer",
+      "price": "R20",
+      "description": "Soda fountain mixer.",
+      "hidden": false
+    },
+    {
+      "id": "m222",
+      "category": "alcohol",
+      "section": "Beers & ciders",
+      "name": "Castle",
+      "price": "R39",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m223",
+      "category": "alcohol",
+      "section": "Beers & ciders",
+      "name": "Castle Lite or Black Label",
+      "price": "R41",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m224",
+      "category": "alcohol",
+      "section": "Beers & ciders",
+      "name": "Amstel or Flying Fish",
+      "price": "R43",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m225",
+      "category": "alcohol",
+      "section": "Beers & ciders",
+      "name": "Windhoek Draught",
+      "price": "R52",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m226",
+      "category": "alcohol",
+      "section": "Beers & ciders",
+      "name": "Savannah or Hunters",
+      "price": "R47",
+      "description": "Savannah, Savannah Light, Hunters Dry or Hunters Gold.",
+      "hidden": false
+    },
+    {
+      "id": "m227",
+      "category": "alcohol",
+      "section": "Wine",
+      "name": "White wine",
+      "price": "Glass R39 · Carafe R78",
+      "description": "Grand Cru, Stein or Late Harvest.",
+      "hidden": false
+    },
+    {
+      "id": "m228",
+      "category": "alcohol",
+      "section": "Wine",
+      "name": "Rosé",
+      "price": "Glass R43 · Carafe R85",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m229",
+      "category": "alcohol",
+      "section": "Wine",
+      "name": "Red wine",
+      "price": "Glass R45 · Carafe R88",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m230",
+      "category": "alcohol",
+      "section": "Dom Pedros",
+      "name": "Dom Pedro",
+      "price": "R55",
+      "description": "Whisky, Kahlua or Amarula.",
+      "hidden": false
+    },
+    {
+      "id": "m231",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Vegetarian wrap platter",
+      "price": "Full R460 · Half R230",
+      "description": "16 spinach and feta beetroot wrap slices, 16 veggie wrap rolls, 15 vegetable spring rolls, cucumber, carrot, green pepper and cocktail tomatoes.",
+      "hidden": false
+    },
+    {
+      "id": "m232",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Sandwich platter",
+      "price": "Full R445 · Half R230",
+      "description": "Order at least a day ahead. 24 chicken mayonnaise, 20 cheese and sambal, 12 potato rostie bites and cocktail tomatoes.",
+      "hidden": false
+    },
+    {
+      "id": "m233",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Party platter 1",
+      "price": "Full R515 · Half R260",
+      "description": "24 deboned rib strips, 12 vegetable spring rolls, 24 cheese and sambal sandwiches, 12 potato rostie bites and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m234",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Party platter 2",
+      "price": "Full R520 · Half R260",
+      "description": "Panko chicken strips, beef samosas, deep-fried viennas, cocktail tomatoes and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m235",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Party platter 3",
+      "price": "Full R510 · Half R260",
+      "description": "18 mini corn dogs, 24 meat triangles, 12 cheese grillers, 16 cheese and sambal wrap slices, 24 boerewors bits, cocktail tomatoes and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m236",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Kiddies platter",
+      "price": "R470",
+      "description": "Mini corn dogs, chicken pops, carrot sticks, cucumber rings, mini cheese grillers, chicken fingers, toasted cheesy rounds and cocktail tomatoes.",
+      "hidden": false
+    },
+    {
+      "id": "m237",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Meaty platter",
+      "price": "Full R535 · Half R270",
+      "description": "Panko chicken strips, boerewors, meat triangles, cheese grillers, deboned ribs, viennas, cocktail tomatoes and a dip.",
+      "hidden": false
+    },
+    {
+      "id": "m238",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Sweet platter 1",
+      "price": "R530",
+      "description": "Ingredients and price may vary slightly. 12 mini blueberry muffins, 16 mini millionaire's shortbread, 16 mini carrot cake, 12 koeksisters, 24 pancake rolls with milk tart and cinnamon sugar, and fruit.",
+      "hidden": false
+    },
+    {
+      "id": "m239",
+      "category": "platters",
+      "section": "Platters",
+      "name": "Sweet platter 2",
+      "price": "Full R520 · Half R260",
+      "description": "Order at least a day ahead. 12 mini peppermint crisp tarts, 12 mini blueberry muffins, 16 mini chocolate ganache casings topped with berries, and 16 pancake rolls with milk tart and cinnamon sugar.",
+      "hidden": false
+    },
+    {
+      "id": "m240",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Milk",
+      "price": "R19",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m241",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Milkshake",
+      "price": "R22",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m242",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Double thick milkshake",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m243",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Gourmet milkshake",
+      "price": "R34",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m244",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Chocochino",
+      "price": "R40",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m245",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Fruit juice",
+      "price": "R28",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m246",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Soda fountain",
+      "price": "R20",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m247",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Float",
+      "price": "R26",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m248",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Fruit crusher",
+      "price": "R42",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m249",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Fruit whip",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m250",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Hot chocolate or Milo",
+      "price": "R50",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m251",
+      "category": "kiddies",
+      "section": "Kiddies drinks",
+      "name": "Baby chino",
+      "price": "R20",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m252",
+      "category": "kiddies",
+      "section": "Kiddies desserts",
+      "name": "Rainbow ice cream",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m253",
+      "category": "kiddies",
+      "section": "Kiddies desserts",
+      "name": "Ice cream & choc sauce",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m254",
+      "category": "kiddies",
+      "section": "Kiddies desserts",
+      "name": "Mr. Ice Cream",
+      "price": "R30",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m255",
+      "category": "kiddies",
+      "section": "Kiddies desserts",
+      "name": "Pancake & ice cream",
+      "price": "R35",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m256",
+      "category": "kiddies",
+      "section": "Kiddies desserts",
+      "name": "Build your own Picasso waffle",
+      "price": "R46",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m257",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Buddy breakfast",
+      "price": "R58",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m258",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Bacon, egg & chips",
+      "price": "R45",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m259",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Eggy bread & cheese",
+      "price": "R48",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m260",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Corn dog & chips",
+      "price": "R60",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m261",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Hot dog & chips",
+      "price": "R55",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m262",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Vienna bites & chips",
+      "price": "R49",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m263",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Chicken or veg burger & chips",
+      "price": "R70",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m264",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Cheese burger & chips",
+      "price": "R74",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m265",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Beef or rib burger & chips",
+      "price": "R70",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m266",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Deboned riblets & chips",
+      "price": "R58",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m267",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Calamari & chips",
+      "price": "R72",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m268",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Chicken run & chips",
+      "price": "R62",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m269",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Toasted cheesy & chips",
+      "price": "R54",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m270",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Fishy fingers & chips",
+      "price": "R55",
+      "description": "",
+      "hidden": false
+    },
+    {
+      "id": "m271",
+      "category": "kiddies",
+      "section": "Jolly meals",
+      "name": "Mini mac & cheese",
+      "price": "R36",
+      "description": "",
+      "hidden": false
+    }
+  ],
+  "promotions": [
+    {
+      "id": "p-senior",
+      "title": "Senior special",
+      "description": "A drink, a main, one side and a dessert. Choose bobotie, quiche, hake or a chicken schnitzel.",
+      "price": "R145",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-mon",
+      "title": "Monday schnitzel",
+      "description": "Single chicken schnitzel with chips and a sauce of your choice.",
+      "price": "R89",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Monday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-tue",
+      "title": "Tuesday waffle",
+      "description": "Waffle with ice cream or cream.",
+      "price": "Half R29 · Full R49",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Tuesday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-wed",
+      "title": "Wednesday milkshakes",
+      "description": "20% off every milkshake.",
+      "price": "20% off",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Wednesday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-thu",
+      "title": "Thursday mac & cheese",
+      "description": "Gourmet mac and cheese.",
+      "price": "R59",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Thursday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-fri",
+      "title": "Friday cheeseburger",
+      "description": "Cheeseburger and chips, with a beef, chicken, rib or vegetable patty.",
+      "price": "R79",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Friday"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "p-sat",
+      "title": "Saturday happy hour",
+      "description": "Buy any 2 mocktails or cocktails and get 50% off the cheapest one.",
+      "price": "50% off",
+      "start": "",
+      "end": "",
+      "weekdays": [
+        "Saturday"
+      ],
+      "hidden": false
+    }
+  ],
+  "hours": [
+    {
+      "id": "mon",
+      "label": "Monday",
+      "value": ""
+    },
+    {
+      "id": "tue",
+      "label": "Tuesday",
+      "value": ""
+    },
+    {
+      "id": "wed",
+      "label": "Wednesday",
+      "value": ""
+    },
+    {
+      "id": "thu",
+      "label": "Thursday",
+      "value": ""
+    },
+    {
+      "id": "fri",
+      "label": "Friday",
+      "value": ""
+    },
+    {
+      "id": "sat",
+      "label": "Saturday",
+      "value": ""
+    },
+    {
+      "id": "sun",
+      "label": "Sunday",
+      "value": ""
+    },
+    {
+      "id": "ph",
+      "label": "Public holidays",
+      "value": ""
+    }
+  ]
+}
